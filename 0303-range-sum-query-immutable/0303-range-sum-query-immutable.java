@@ -1,20 +1,19 @@
-class NumArray 
-{
-    int[] pre; 
-    public NumArray(int[] nums){
-        int n=nums.length;  
-        pre = new int[n];
-        pre[0]=nums[0];
-        for(int i=1;i<n;i++)
-        {
-            pre[i]=nums[i]+pre[i-1];
+class NumArray {
+
+    int[] prefix;
+
+    public NumArray(int[] nums) {
+
+        prefix = new int[nums.length + 1];
+
+        for (int i = 0; i < nums.length; i++) {
+
+            prefix[i + 1] = prefix[i] + nums[i];
         }
     }
-    
-    public int sumRange(int left, int right) 
-    {
-        if(left==0) return pre[right];
-        return pre[right]-pre[left-1];
-    }
 
+    public int sumRange(int left, int right) {
+
+        return prefix[right + 1] - prefix[left];
+    }
 }
