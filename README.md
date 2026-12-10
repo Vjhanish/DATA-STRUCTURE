@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0014-longest-common-prefix) |
 | [0053-maximum-subarray](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0053-maximum-subarray) |
+| [1656-design-an-ordered-stream](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/1656-design-an-ordered-stream) |
 | [2295-replace-elements-in-an-array](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/2301-match-substring-after-replacement) |
 ## Divide and Conquer
@@ -45,10 +46,19 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [1656-design-an-ordered-stream](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/1656-design-an-ordered-stream) |
 | [2295-replace-elements-in-an-array](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/2301-match-substring-after-replacement) |
 ## String Matching
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/2301-match-substring-after-replacement) |
+## Design
+|  |
+| ------- |
+| [1656-design-an-ordered-stream](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/1656-design-an-ordered-stream) |
+## Data Stream
+|  |
+| ------- |
+| [1656-design-an-ordered-stream](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/1656-design-an-ordered-stream) |
 <!---LeetCode Topics End-->
