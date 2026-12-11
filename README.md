@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0014-longest-common-prefix) |
 | [0412-fizz-buzz](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0412-fizz-buzz) |
 | [2301-match-substring-after-replacement](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/2301-match-substring-after-replacement) |
+| [3983-subsequence-after-one-replacement](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/3983-subsequence-after-one-replacement) |
 ## Simulation
 |  |
 | ------- |
@@ -67,4 +68,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0303-range-sum-query-immutable) |
+## Two Pointers
+|  |
+| ------- |
+| [3983-subsequence-after-one-replacement](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/3983-subsequence-after-one-replacement) |
 <!---LeetCode Topics End-->
