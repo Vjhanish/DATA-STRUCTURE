@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0133-clone-graph](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0133-clone-graph) |
 | [1656-design-an-ordered-stream](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/1656-design-an-ordered-stream) |
 | [2295-replace-elements-in-an-array](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/2301-match-substring-after-replacement) |
@@ -72,4 +73,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3983-subsequence-after-one-replacement](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/3983-subsequence-after-one-replacement) |
+## Depth-First Search
+|  |
+| ------- |
+| [0133-clone-graph](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0133-clone-graph) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0133-clone-graph](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0133-clone-graph) |
+## Graph Theory
+|  |
+| ------- |
+| [0133-clone-graph](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0133-clone-graph) |
 <!---LeetCode Topics End-->
