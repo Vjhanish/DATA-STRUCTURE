@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0014-longest-common-prefix) |
+| [0383-ransom-note](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0383-ransom-note) |
 | [0412-fizz-buzz](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0412-fizz-buzz) |
 | [0771-jewels-and-stones](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0771-jewels-and-stones) |
 | [2301-match-substring-after-replacement](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/2301-match-substring-after-replacement) |
@@ -56,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0133-clone-graph](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0133-clone-graph) |
+| [0383-ransom-note](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0383-ransom-note) |
 | [0771-jewels-and-stones](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0771-jewels-and-stones) |
 | [1656-design-an-ordered-stream](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/1656-design-an-ordered-stream) |
 | [2295-replace-elements-in-an-array](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/2295-replace-elements-in-an-array) |
@@ -93,4 +95,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0133-clone-graph](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0133-clone-graph) |
+## Counting
+|  |
+| ------- |
+| [0383-ransom-note](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0383-ransom-note) |
 <!---LeetCode Topics End-->
