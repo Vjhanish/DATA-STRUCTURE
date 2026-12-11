@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0014-longest-common-prefix) |
 | [0053-maximum-subarray](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0053-maximum-subarray) |
+| [0118-pascals-triangle](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0118-pascals-triangle) |
 | [0303-range-sum-query-immutable](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0303-range-sum-query-immutable) |
 | [1656-design-an-ordered-stream](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/1656-design-an-ordered-stream) |
 | [2295-replace-elements-in-an-array](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/2295-replace-elements-in-an-array) |
@@ -18,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0053-maximum-subarray) |
+| [0118-pascals-triangle](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0118-pascals-triangle) |
 ## Math
 |  |
 | ------- |
