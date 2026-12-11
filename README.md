@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0412-fizz-buzz](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0412-fizz-buzz) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
+| [3360-stone-removal-game](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/3360-stone-removal-game) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -41,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0412-fizz-buzz](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0412-fizz-buzz) |
 | [2295-replace-elements-in-an-array](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/2295-replace-elements-in-an-array) |
+| [3360-stone-removal-game](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/3360-stone-removal-game) |
 ## Trie
 |  |
 | ------- |
