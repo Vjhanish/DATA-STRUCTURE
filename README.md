@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0053-maximum-subarray) |
 | [0118-pascals-triangle](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0119-pascals-triangle-ii) |
+| [0198-house-robber](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0198-house-robber) |
 | [0303-range-sum-query-immutable](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0303-range-sum-query-immutable) |
 | [1656-design-an-ordered-stream](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/1656-design-an-ordered-stream) |
 | [2295-replace-elements-in-an-array](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/2295-replace-elements-in-an-array) |
@@ -22,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0053-maximum-subarray) |
 | [0118-pascals-triangle](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0119-pascals-triangle-ii) |
+| [0198-house-robber](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0198-house-robber) |
 ## Math
 |  |
 | ------- |
