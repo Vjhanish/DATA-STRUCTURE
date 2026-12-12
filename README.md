@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1656-design-an-ordered-stream](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/1656-design-an-ordered-stream) |
 | [2295-replace-elements-in-an-array](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/2301-match-substring-after-replacement) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -33,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [3360-stone-removal-game](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/3360-stone-removal-game) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -108,4 +110,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0202-happy-number) |
+## Greedy
+|  |
+| ------- |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+## Sorting
+|  |
+| ------- |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 <!---LeetCode Topics End-->
