@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0198-house-robber) |
 | [0303-range-sum-query-immutable](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0303-range-sum-query-immutable) |
 | [1656-design-an-ordered-stream](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/1656-design-an-ordered-stream) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2295-replace-elements-in-an-array](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/2301-match-substring-after-replacement) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -25,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0118-pascals-triangle](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0119-pascals-triangle-ii) |
 | [0198-house-robber](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0198-house-robber) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Math
 |  |
 | ------- |
@@ -118,4 +120,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+## Matrix
+|  |
+| ------- |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/2088-count-fertile-pyramids-in-a-land) |
 <!---LeetCode Topics End-->
