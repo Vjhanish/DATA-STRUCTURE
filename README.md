@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0119-pascals-triangle-ii](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0119-pascals-triangle-ii) |
 | [0198-house-robber](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0198-house-robber) |
 | [0303-range-sum-query-immutable](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0303-range-sum-query-immutable) |
+| [1260-shift-2d-grid](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/1260-shift-2d-grid) |
 | [1656-design-an-ordered-stream](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/1656-design-an-ordered-stream) |
 | [1992-find-all-groups-of-farmland](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/2088-count-fertile-pyramids-in-a-land) |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0412-fizz-buzz](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0412-fizz-buzz) |
+| [1260-shift-2d-grid](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/1260-shift-2d-grid) |
 | [2295-replace-elements-in-an-array](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/3360-stone-removal-game) |
 ## Trie
@@ -128,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [1260-shift-2d-grid](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/1260-shift-2d-grid) |
 | [1992-find-all-groups-of-farmland](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/2088-count-fertile-pyramids-in-a-land) |
 <!---LeetCode Topics End-->
