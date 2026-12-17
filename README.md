@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0044-wildcard-matching](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0044-wildcard-matching) |
 | [0053-maximum-subarray](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0053-maximum-subarray) |
 | [0118-pascals-triangle](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0119-pascals-triangle-ii) |
@@ -50,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0014-longest-common-prefix) |
+| [0044-wildcard-matching](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0044-wildcard-matching) |
 | [0383-ransom-note](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0383-ransom-note) |
 | [0412-fizz-buzz](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0412-fizz-buzz) |
 | [0771-jewels-and-stones](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0771-jewels-and-stones) |
@@ -123,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0044-wildcard-matching](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0044-wildcard-matching) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Sorting
 |  |
@@ -138,4 +141,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
+## Recursion
+|  |
+| ------- |
+| [0044-wildcard-matching](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0044-wildcard-matching) |
 <!---LeetCode Topics End-->
