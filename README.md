@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0303-range-sum-query-immutable](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0303-range-sum-query-immutable) |
 | [1260-shift-2d-grid](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/1260-shift-2d-grid) |
 | [1656-design-an-ordered-stream](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/1656-design-an-ordered-stream) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2295-replace-elements-in-an-array](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/2295-replace-elements-in-an-array) |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0383-ransom-note](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0383-ransom-note) |
 | [0412-fizz-buzz](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0412-fizz-buzz) |
 | [0771-jewels-and-stones](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0771-jewels-and-stones) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2301-match-substring-after-replacement](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/2301-match-substring-after-replacement) |
 | [3983-subsequence-after-one-replacement](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/3983-subsequence-after-one-replacement) |
 ## Simulation
@@ -102,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0202-happy-number) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3983-subsequence-after-one-replacement](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/3983-subsequence-after-one-replacement) |
 ## Depth-First Search
 |  |
