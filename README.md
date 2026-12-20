@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2295-replace-elements-in-an-array](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/2301-match-substring-after-replacement) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3514-number-of-unique-xor-triplets-ii](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/3514-number-of-unique-xor-triplets-ii) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
@@ -48,11 +49,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [3360-stone-removal-game](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/3360-stone-removal-game) |
+| [3514-number-of-unique-xor-triplets-ii](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/3514-number-of-unique-xor-triplets-ii) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
+| [3514-number-of-unique-xor-triplets-ii](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/3514-number-of-unique-xor-triplets-ii) |
 ## String
 |  |
 | ------- |
@@ -150,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Enumeration
 |  |
 | ------- |
+| [3514-number-of-unique-xor-triplets-ii](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/3514-number-of-unique-xor-triplets-ii) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Recursion
 |  |
