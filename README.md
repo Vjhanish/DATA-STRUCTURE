@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0014-longest-common-prefix) |
 | [0045-jump-game-ii](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0053-maximum-subarray) |
+| [0084-largest-rectangle-in-histogram](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0084-largest-rectangle-in-histogram) |
 | [0118-pascals-triangle](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0119-pascals-triangle-ii) |
 | [0198-house-robber](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0198-house-robber) |
@@ -168,9 +169,15 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0084-largest-rectangle-in-histogram) |
 | [2104-sum-of-subarray-ranges](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/2104-sum-of-subarray-ranges) |
 ## Monotonic Stack
 |  |
 | ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0084-largest-rectangle-in-histogram) |
 | [2104-sum-of-subarray-ranges](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/2104-sum-of-subarray-ranges) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0084-largest-rectangle-in-histogram) |
 <!---LeetCode Topics End-->
