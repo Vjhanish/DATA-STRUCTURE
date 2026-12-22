@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0198-house-robber) |
 | [0303-range-sum-query-immutable](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0303-range-sum-query-immutable) |
 | [1260-shift-2d-grid](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/1260-shift-2d-grid) |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1656-design-an-ordered-stream](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/1656-design-an-ordered-stream) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/1992-find-all-groups-of-farmland) |
@@ -150,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Matrix
@@ -185,4 +187,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0084-largest-rectangle-in-histogram) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 <!---LeetCode Topics End-->
