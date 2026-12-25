@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0202-happy-number) |
 | [0319-bulb-switcher](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0319-bulb-switcher) |
 | [0412-fizz-buzz](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0412-fizz-buzz) |
+| [0672-bulb-switcher-ii](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0672-bulb-switcher-ii) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [3360-stone-removal-game](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/3360-stone-removal-game) |
@@ -59,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0672-bulb-switcher-ii) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/3514-number-of-unique-xor-triplets-ii) |
 ## String
@@ -127,12 +129,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0133-clone-graph](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0133-clone-graph) |
+| [0672-bulb-switcher-ii](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0672-bulb-switcher-ii) |
 | [1992-find-all-groups-of-farmland](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/1992-find-all-groups-of-farmland) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0107-binary-tree-level-order-traversal-ii) |
 | [0133-clone-graph](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0133-clone-graph) |
+| [0672-bulb-switcher-ii](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0672-bulb-switcher-ii) |
 | [1992-find-all-groups-of-farmland](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/1992-find-all-groups-of-farmland) |
 ## Graph Theory
 |  |
