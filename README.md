@@ -59,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3360-stone-removal-game](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/3360-stone-removal-game) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/3514-number-of-unique-xor-triplets-ii) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3894-traffic-signal-color](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/3894-traffic-signal-color) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -80,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3894-traffic-signal-color](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/3983-subsequence-after-one-replacement) |
 ## Simulation
 |  |
@@ -89,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2295-replace-elements-in-an-array](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/3360-stone-removal-game) |
 | [3842-toggle-light-bulbs](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/3894-traffic-signal-color) |
 ## Trie
 |  |
 | ------- |
