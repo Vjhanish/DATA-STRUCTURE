@@ -75,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0383-ransom-note](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0383-ransom-note) |
 | [0412-fizz-buzz](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0412-fizz-buzz) |
 | [0771-jewels-and-stones](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0771-jewels-and-stones) |
+| [1844-replace-all-digits-with-characters](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2262-total-appeal-of-a-string](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/2262-total-appeal-of-a-string) |
