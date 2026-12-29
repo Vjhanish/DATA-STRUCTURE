@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2301-match-substring-after-replacement](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/2301-match-substring-after-replacement) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/3514-number-of-unique-xor-triplets-ii) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3842-toggle-light-bulbs](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/3842-toggle-light-bulbs) |
@@ -45,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2262-total-appeal-of-a-string](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/2262-total-appeal-of-a-string) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Math
 |  |
@@ -67,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0672-bulb-switcher-ii](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0672-bulb-switcher-ii) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/3514-number-of-unique-xor-triplets-ii) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## String
 |  |
 | ------- |
@@ -155,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0133-clone-graph](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0133-clone-graph) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Counting
 |  |
 | ------- |
@@ -236,4 +240,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/0107-binary-tree-level-order-traversal-ii) |
+## Topological Sort
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
