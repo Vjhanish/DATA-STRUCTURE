@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/3514-number-of-unique-xor-triplets-ii) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+| [3731-find-missing-elements](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3842-toggle-light-bulbs](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/3842-toggle-light-bulbs) |
@@ -118,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2301-match-substring-after-replacement](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/2301-match-substring-after-replacement) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3731-find-missing-elements](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/3731-find-missing-elements) |
 | [3842-toggle-light-bulbs](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/3842-toggle-light-bulbs) |
 ## String Matching
 |  |
@@ -189,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3731-find-missing-elements](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3842-toggle-light-bulbs](https://github.com/Vjhanish/DATA-STRUCTURE/tree/master/3842-toggle-light-bulbs) |
 ## Matrix
